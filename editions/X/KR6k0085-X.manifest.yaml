@@ -1,0 +1,362 @@
+canonical_identifier: bkk:krp/KR6k0085/X/v1
+canonical_location: https://kanripo.org/bkk/KR6k0085/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 梵網菩薩戒經疏註
+  identifiers:
+    krp: KR6k0085
+    cbeta: X38n0678
+    cbeta_old_id: X38n0678
+    authorityid: CA0000996
+    json_key: X0678
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X38/X38n0678.xml
+    old_id: X38n0678
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0085_000-X.yaml, hash: 'sha256:8e978d19171e923ca59c96886c8b367c7a04b93443400549df8473e4ab0863e9'}
+  - {seq: 2, filename: KR6k0085_002-X.yaml, hash: 'sha256:94bf1362ff6783e6b45352b24c8292b8c27994fad546ee56fdf3d400875e0597'}
+  - {seq: 3, filename: KR6k0085_003-X.yaml, hash: 'sha256:e8aaf1e9a11862bd6256a5ce5c5af54a87347df4bb01f17e220c978427fcfd5d'}
+  - {seq: 4, filename: KR6k0085_004-X.yaml, hash: 'sha256:6ffba108cecd57113fac0b46ae723871dbe3ad4ce535ca546f2910369a800f56'}
+  - {seq: 5, filename: KR6k0085_005-X.yaml, hash: 'sha256:884b79fb4f907115fa52d30edea160caf6d8e7c9952f1d996e66b82348162167'}
+  - {seq: 6, filename: KR6k0085_006-X.yaml, hash: 'sha256:e67ff02850eb7036780156cbf1db21039b21f4b091b072a23407a79b50449a9b'}
+  - {seq: 7, filename: KR6k0085_007-X.yaml, hash: 'sha256:0c000b8400bef5c2bdcbf57be2a473642155bd291e68af79cead216b37b46d17'}
+  - {seq: 8, filename: KR6k0085_008-X.yaml, hash: 'sha256:5b5357ead317a309e884f78fe2ed834e4a790ceaf6a78c394fcef09ec3de6552'}
+  - {seq: 9, filename: KR6k0085_009-X.yaml, hash: 'sha256:5fae2adda5c57e95f127507b9cb2addf35d3d0ac0efd242eb997df54d3b7b733'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0085_000-X.markers.yaml, hash: 'sha256:493ca101d129b92ac609017ec5fa33dd692b93a7ce40f7a48e052bdaad14dcfd'}
+  - {seq: 2, role: markers, filename: assets/KR6k0085_002-X.markers.yaml, hash: 'sha256:d1405aab96a0efd2a8c10a9c609f930f6a54a10b21183651c62a74568596c737'}
+  - {seq: 3, role: markers, filename: assets/KR6k0085_003-X.markers.yaml, hash: 'sha256:4fec03ed0e0dadd4d9540d31216d13794ae1be79b742afe7528b372542cded89'}
+  - {seq: 4, role: markers, filename: assets/KR6k0085_004-X.markers.yaml, hash: 'sha256:2203055ac0e81ad862368d51a66593fb78cf53df2855fdff040a7d17fee739cc'}
+  - {seq: 5, role: markers, filename: assets/KR6k0085_005-X.markers.yaml, hash: 'sha256:61a402e07ef47a4716f44f4a104fe69307ca080c5f474597883c765b387fa7de'}
+  - {seq: 6, role: markers, filename: assets/KR6k0085_006-X.markers.yaml, hash: 'sha256:7c3e7c6c9ed891179eee3d5df545d67e7d26096f93b715787776de5838446be5'}
+  - {seq: 7, role: markers, filename: assets/KR6k0085_007-X.markers.yaml, hash: 'sha256:d27015e66efb4c9f7bb568533fc472149b6ce75fa075421c1d55c129f92850e2'}
+  - {seq: 8, role: markers, filename: assets/KR6k0085_008-X.markers.yaml, hash: 'sha256:657768fdf38bc1a89208d553b4322335fb91e6cf2b10cde10ed6beb1392bf435'}
+  - {seq: 9, role: markers, filename: assets/KR6k0085_009-X.markers.yaml, hash: 'sha256:c7c2690e519b1749c37d78a401d8c1f58322b911d380932a9fe214142d40c8bd'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0085_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 678-A 梵網經菩薩心地品戒疏(并序)
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0085_X_000-mulu-2
+    span:
+    - front
+    - 283
+    - 283
+  label: 梵網菩薩戒經疏註
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0085_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 8974
+  label: 梵網菩薩戒經疏註
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0085_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 11973
+  label: 梵網經菩薩心地品戒疏卷上之二
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0085_X_1c-juan-start
+    span:
+    - body
+    - 0
+    - 10593
+  label: 梵網經菩薩心地品戒疏卷上之三
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0085_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 12263
+  label: 註菩薩戒經卷中一
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0085_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 12476
+  label: 菩薩戒經卷中之二
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0085_X_2c-juan-start
+    span:
+    - body
+    - 0
+    - 12015
+  label: 註菩薩戒經卷之中三
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0085_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 10059
+  label: 註菩薩戒經卷下之一
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 16594
+  label: 註菩薩戒經卷下之二
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-1
+    span:
+    - body
+    - 14932
+    - 14932
+  label: No. 678-B
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-2
+    span:
+    - body
+    - 15166
+    - 15166
+  label: 半月布薩法式
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-3
+    span:
+    - body
+    - 15200
+    - 15200
+  label: 一鳴鐘集眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-4
+    span:
+    - body
+    - 15271
+    - 15271
+  label: 二作禮說布薩偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-5
+    span:
+    - body
+    - 15330
+    - 15330
+  label: 三法事僧出眾秉白行事
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-6
+    span:
+    - body
+    - 15464
+    - 15464
+  label: 四維那鳴槌曰眾警念發願
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-7
+    span:
+    - body
+    - 15652
+    - 15652
+  label: 五白未發心者出
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-8
+    span:
+    - body
+    - 15699
+    - 15699
+  label: 五問持
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-9
+    span:
+    - body
+    - 15757
+    - 15757
+  label: 六問小護
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-10
+    span:
+    - body
+    - 15781
+    - 15781
+  label: 七問清淨入
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-11
+    span:
+    - body
+    - 15941
+    - 15941
+  label: 九行在家籌
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-12
+    span:
+    - body
+    - 15972
+    - 15972
+  label: 十結唱籌數
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-13
+    span:
+    - body
+    - 16039
+    - 16039
+  label: 十一請上座說戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-14
+    span:
+    - body
+    - 16160
+    - 16160
+  label: 十二請說戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-15
+    span:
+    - body
+    - 16196
+    - 16196
+  label: 十三戒師陞座
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-16
+    span:
+    - body
+    - 16256
+    - 16256
+  label: 十四梵音
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-17
+    span:
+    - body
+    - 16276
+    - 16276
+  label: 十五燒香散花
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-18
+    span:
+    - body
+    - 16363
+    - 16363
+  label: 十六誦戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-19
+    span:
+    - body
+    - 16376
+    - 16376
+  label: 十七誦畢梵唱
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-20
+    span:
+    - body
+    - 16418
+    - 16418
+  label: 十八戒師禮謝
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-21
+    span:
+    - body
+    - 16470
+    - 16470
+  label: 十九三歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0085_X_3b-mulu-22
+    span:
+    - body
+    - 16550
+    - 16550
+  label: 二十大眾慶快
+  type: mulu
+  level: 1
+hash: sha256:ecfce3682dd41d7338206c8d9f79550f527785806ac6688119ddf35af5c3f408
